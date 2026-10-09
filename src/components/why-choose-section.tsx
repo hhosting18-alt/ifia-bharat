@@ -19,7 +19,7 @@ export default function WhyChooseSection() {
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-20 sm:px-6 md:py-28 lg:grid-cols-12 lg:px-8">
         <div className="lg:col-span-4">
           <h2 className="font-wide text-3xl font-extrabold leading-[1.05] tracking-[-0.03em] md:text-4xl">
-            Why innovators join IFIA&nbsp;Bharat
+            Why innovators choose IFIA&nbsp;Bharat
           </h2>
         </div>
 
