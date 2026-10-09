@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Allow: /about
+Allow: /about/message
+Allow: /about/leaderships
+Allow: /memberships
+Allow: /contact
+Allow: /get-involved
+Disallow: /private/
+Disallow: /admin/
+Disallow: /api/
+
+Sitemap: https://ifia-bharat-dev.vercel.app/sitemap.xml
