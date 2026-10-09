@@ -39,9 +39,9 @@ function EventCard({ className = "" }: { className?: string }) {
 export default function HeroBanner() {
   return (
     <section className="relative overflow-hidden bg-ink text-white">
-      <div className="lg:grid lg:min-h-[640px] lg:grid-cols-2">
-        {/* Photo: top on mobile, right half on desktop */}
-        <div className="relative h-[300px] sm:h-[420px] lg:order-2 lg:h-auto">
+      <div className="flex flex-col lg:grid lg:min-h-[640px] lg:grid-cols-2">
+        {/* Photo: below the text on mobile, right half on desktop */}
+        <div className="relative order-2 h-[260px] sm:h-[420px] lg:h-auto">
           <Image
             src="/images/homeimage.jpg"
             alt="IFIA Bharat innovators"
@@ -51,12 +51,12 @@ export default function HeroBanner() {
             className="object-cover"
           />
           <span aria-hidden className="absolute inset-y-0 left-0 hidden w-1.5 bg-saffron lg:block" />
-          <span aria-hidden className="absolute inset-x-0 bottom-0 h-1.5 bg-saffron lg:hidden" />
+          <span aria-hidden className="absolute inset-x-0 top-0 h-1.5 bg-saffron lg:hidden" />
           <EventCard className="absolute bottom-8 left-8 right-8 hidden max-w-md lg:block xl:left-12" />
         </div>
 
         {/* Text */}
-        <div className="relative flex items-center lg:order-1">
+        <div className="relative order-1 flex items-center">
           <div
             aria-hidden
             className="absolute inset-0 bg-grid [mask-image:radial-gradient(ellipse_90%_80%_at_30%_50%,black,transparent)]"
