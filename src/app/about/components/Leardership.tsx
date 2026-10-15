@@ -14,6 +14,13 @@ impactful leadership at a national level.`,
     image: "/images/anand2.jpg",
   },
   {
+    name: "Sagar Moudgal",
+    role: "President, Academia & Industries Connect",
+    bio: `Bridges academia and industry, building partnerships that connect institutions, researchers and 
+students with industry to drive innovation and real-world impact.`,
+    image: "/images/president-academia.jpeg",
+  },
+  {
     name: "Dr.Marcelo Vivacqua",
     role: "Principal Mentor",
     bio: ` Veterinary doctor, biotech innovator, TOP100 inventor, ABIPIR founder, and creator of 
