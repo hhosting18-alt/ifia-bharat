@@ -38,7 +38,7 @@ IFIA-ABIPIR Global Startup Connections Program.`,
     name: "Dr. KARTHIK RAMESH",
     role: "Board Director",
     bio: `Healthcare technology leader, AI/ML pioneer, Sentinel AI ML Labs founder, 100+ awards recipient, and digital transformation expert with 25+ years of global CXO experience across financial services and healthcare platforms.`,
-    image: "/images/karthik-ifia.png",
+    image: "/images/karthik-ramesh.jpeg",
   },
 //   {
 //     name: "Dr.INV.Vishal Rao",
