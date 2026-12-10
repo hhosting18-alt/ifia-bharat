@@ -69,13 +69,6 @@ mentoring in incubator ecosystems and product development.`,
     image: "/images/SHIV KIRAN.jpeg",
   },
   {
-    name: "Dr.Satish M Bhavankar",
-    role: "Board Member",
-    bio: ` Visionary leader empowering startups to scale nationally and globally, driving innovation, 
-strategic growth, and entrepreneurial success.`,
-    image: "/images/DR.SATISH.JPG",
-  },
-  {
     name: "Sanjay Koppikar",
     role: "Advisory board",
     bio: `Bangalore serial entrepreneur, IIMB alum, EvoluteIQ/Quadwave co-founder, author, TEDx speaker, launching “Million Mutinies” for social impact.`,
